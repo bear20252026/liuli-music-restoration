@@ -1,0 +1,56 @@
+/*
+ * 【反编译产物】jadx 1.5.0 从 classes.dex 还原，非原始源码；
+ *  Compose/Kotlin 语法已被还原为等价 Java 写法（Composer、suspend 状态机等）。
+ * 【推断职责】播放控制逻辑（上下曲、进度、模式）
+ * 【重命名】j3.C0868o → j3.PlaybackController（语义推断，非原始命名）
+ */
+package j3;
+
+import com.liuli.music.data.AppSettings;
+import com.liuli.music.data.UiLayout;
+
+/* renamed from: j3.o, reason: case insensitive filesystem */
+/* loaded from: classes.dex */
+public final /* synthetic */ class PlaybackController implements B3.c {
+
+    /* renamed from: n, reason: collision with root package name */
+    public final /* synthetic */ int f10455n;
+
+    /* renamed from: o, reason: collision with root package name */
+    public final /* synthetic */ float f10456o;
+
+    public /* synthetic */ PlaybackController(float f5, int i5) {
+        this.f10455n = i5;
+        this.f10456o = f5;
+    }
+
+    @Override // B3.c
+    public final Object invoke(Object obj) {
+        AppSettings copy;
+        AppSettings copy2;
+        UiLayout copy3;
+        AppSettings copy4;
+        switch (this.f10455n) {
+            case 0:
+                AppSettings appSettings = (AppSettings) obj;
+                C3.l.f(appSettings, "it");
+                copy = appSettings.copy((r60 & 1) != 0 ? appSettings.playQuality : null, (r60 & 2) != 0 ? appSettings.playQualityCustomized : false, (r60 & 4) != 0 ? appSettings.lowDataMode : false, (r60 & 8) != 0 ? appSettings.fadeInOut : false, (r60 & 16) != 0 ? appSettings.pauseOnUnplug : false, (r60 & 32) != 0 ? appSettings.skipIntroSec : 0, (r60 & 64) != 0 ? appSettings.autoNextOnError : false, (r60 & 128) != 0 ? appSettings.keepAliveEnabled : false, (r60 & 256) != 0 ? appSettings.rememberSpeed : false, (r60 & 512) != 0 ? appSettings.speed : this.f10456o, (r60 & 1024) != 0 ? appSettings.repeatMode : null, (r60 & 2048) != 0 ? appSettings.downloadQuality : null, (r60 & 4096) != 0 ? appSettings.askQualityOnDownload : false, (r60 & 8192) != 0 ? appSettings.downloadLyric : false, (r60 & 16384) != 0 ? appSettings.showTranslation : false, (r60 & 32768) != 0 ? appSettings.lyricFontSp : 0, (r60 & 65536) != 0 ? appSettings.desktopLyrics : false, (r60 & 131072) != 0 ? appSettings.desktopLyricsLocked : false, (r60 & 262144) != 0 ? appSettings.desktopLyricsY : 0, (r60 & 524288) != 0 ? appSettings.desktopLyricsColor : 0, (r60 & 1048576) != 0 ? appSettings.lockScreenLyrics : false, (r60 & 2097152) != 0 ? appSettings.lockScreenStyle : 0, (r60 & 4194304) != 0 ? appSettings.playerStyle : null, (r60 & 8388608) != 0 ? appSettings.themeMode : null, (r60 & 16777216) != 0 ? appSettings.accentIndex : 0, (r60 & 33554432) != 0 ? appSettings.uiPreset : null, (r60 & 67108864) != 0 ? appSettings.uiCustomized : false, (r60 & 134217728) != 0 ? appSettings.ui : null, (r60 & 268435456) != 0 ? appSettings.appIcon : null, (r60 & 536870912) != 0 ? appSettings.eqEnabled : false, (r60 & 1073741824) != 0 ? appSettings.eqPreset : null, (r60 & Integer.MIN_VALUE) != 0 ? appSettings.eqGains : null, (r61 & 1) != 0 ? appSettings.eqPreamp : 0.0f, (r61 & 2) != 0 ? appSettings.cacheLimitMb : 0, (r61 & 4) != 0 ? appSettings.nickname : null, (r61 & 8) != 0 ? appSettings.signature : null, (r61 & 16) != 0 ? appSettings.avatarPath : null, (r61 & 32) != 0 ? appSettings.bannerIndex : 0, (r61 & 64) != 0 ? appSettings.searchSource : null, (r61 & 128) != 0 ? appSettings.searchHistory : null, (r61 & 256) != 0 ? appSettings.disabledSources : null, (r61 & 512) != 0 ? appSettings.playerShortcuts : null);
+                return copy;
+            case 1:
+                AppSettings appSettings2 = (AppSettings) obj;
+                C3.l.f(appSettings2, "it");
+                copy2 = appSettings2.copy((r60 & 1) != 0 ? appSettings2.playQuality : null, (r60 & 2) != 0 ? appSettings2.playQualityCustomized : false, (r60 & 4) != 0 ? appSettings2.lowDataMode : false, (r60 & 8) != 0 ? appSettings2.fadeInOut : false, (r60 & 16) != 0 ? appSettings2.pauseOnUnplug : false, (r60 & 32) != 0 ? appSettings2.skipIntroSec : 0, (r60 & 64) != 0 ? appSettings2.autoNextOnError : false, (r60 & 128) != 0 ? appSettings2.keepAliveEnabled : false, (r60 & 256) != 0 ? appSettings2.rememberSpeed : false, (r60 & 512) != 0 ? appSettings2.speed : 0.0f, (r60 & 1024) != 0 ? appSettings2.repeatMode : null, (r60 & 2048) != 0 ? appSettings2.downloadQuality : null, (r60 & 4096) != 0 ? appSettings2.askQualityOnDownload : false, (r60 & 8192) != 0 ? appSettings2.downloadLyric : false, (r60 & 16384) != 0 ? appSettings2.showTranslation : false, (r60 & 32768) != 0 ? appSettings2.lyricFontSp : E3.a.g0(this.f10456o), (r60 & 65536) != 0 ? appSettings2.desktopLyrics : false, (r60 & 131072) != 0 ? appSettings2.desktopLyricsLocked : false, (r60 & 262144) != 0 ? appSettings2.desktopLyricsY : 0, (r60 & 524288) != 0 ? appSettings2.desktopLyricsColor : 0, (r60 & 1048576) != 0 ? appSettings2.lockScreenLyrics : false, (r60 & 2097152) != 0 ? appSettings2.lockScreenStyle : 0, (r60 & 4194304) != 0 ? appSettings2.playerStyle : null, (r60 & 8388608) != 0 ? appSettings2.themeMode : null, (r60 & 16777216) != 0 ? appSettings2.accentIndex : 0, (r60 & 33554432) != 0 ? appSettings2.uiPreset : null, (r60 & 67108864) != 0 ? appSettings2.uiCustomized : false, (r60 & 134217728) != 0 ? appSettings2.ui : null, (r60 & 268435456) != 0 ? appSettings2.appIcon : null, (r60 & 536870912) != 0 ? appSettings2.eqEnabled : false, (r60 & 1073741824) != 0 ? appSettings2.eqPreset : null, (r60 & Integer.MIN_VALUE) != 0 ? appSettings2.eqGains : null, (r61 & 1) != 0 ? appSettings2.eqPreamp : 0.0f, (r61 & 2) != 0 ? appSettings2.cacheLimitMb : 0, (r61 & 4) != 0 ? appSettings2.nickname : null, (r61 & 8) != 0 ? appSettings2.signature : null, (r61 & 16) != 0 ? appSettings2.avatarPath : null, (r61 & 32) != 0 ? appSettings2.bannerIndex : 0, (r61 & 64) != 0 ? appSettings2.searchSource : null, (r61 & 128) != 0 ? appSettings2.searchHistory : null, (r61 & 256) != 0 ? appSettings2.disabledSources : null, (r61 & 512) != 0 ? appSettings2.playerShortcuts : null);
+                return copy2;
+            case 2:
+                UiLayout uiLayout = (UiLayout) obj;
+                C3.l.f(uiLayout, "c");
+                copy3 = uiLayout.copy((r73 & 1) != 0 ? uiLayout.cornerDp : 0, (r73 & 2) != 0 ? uiLayout.glassStrength : this.f10456o, (r73 & 4) != 0 ? uiLayout.borderAlpha : 0.0f, (r73 & 8) != 0 ? uiLayout.blurRadiusDp : 0, (r73 & 16) != 0 ? uiLayout.backdropDim : 0.0f, (r73 & 32) != 0 ? uiLayout.aurora : false, (r73 & 64) != 0 ? uiLayout.baseStyle : null, (r73 & 128) != 0 ? uiLayout.sectionFontSp : 0, (r73 & 256) != 0 ? uiLayout.smallTagRadiusDp : 0, (r73 & 512) != 0 ? uiLayout.songCoverRadiusDp : 0, (r73 & 1024) != 0 ? uiLayout.navStyle : null, (r73 & 2048) != 0 ? uiLayout.bottomBarHeightDp : 0, (r73 & 4096) != 0 ? uiLayout.bottomBarCornerDp : 0, (r73 & 8192) != 0 ? uiLayout.showTabLabels : false, (r73 & 16384) != 0 ? uiLayout.tabIconBg : false, (r73 & 32768) != 0 ? uiLayout.tabWidthDp : 0, (r73 & 65536) != 0 ? uiLayout.miniStyle : null, (r73 & 131072) != 0 ? uiLayout.miniHeightDp : 0, (r73 & 262144) != 0 ? uiLayout.miniCornerDp : 0, (r73 & 524288) != 0 ? uiLayout.miniRoundCover : false, (r73 & 1048576) != 0 ? uiLayout.miniCoverSizeDp : 0, (r73 & 2097152) != 0 ? uiLayout.showMiniQuality : false, (r73 & 4194304) != 0 ? uiLayout.showMiniProgress : false, (r73 & 8388608) != 0 ? uiLayout.showMiniQueue : false, (r73 & 16777216) != 0 ? uiLayout.homePaddingDp : 0, (r73 & 33554432) != 0 ? uiLayout.headerFontSp : 0, (r73 & 67108864) != 0 ? uiLayout.showGreeting : false, (r73 & 134217728) != 0 ? uiLayout.showSearchBar : false, (r73 & 268435456) != 0 ? uiLayout.searchBarHeightDp : 0, (r73 & 536870912) != 0 ? uiLayout.bannerRatio : 0.0f, (r73 & 1073741824) != 0 ? uiLayout.bannerCornerDp : 0, (r73 & Integer.MIN_VALUE) != 0 ? uiLayout.quickEntryWidthDp : 0, (r74 & 1) != 0 ? uiLayout.gridColumns : 0, (r74 & 2) != 0 ? uiLayout.playlistCardRatio : 0.0f, (r74 & 4) != 0 ? uiLayout.playlistCardCornerDp : 0, (r74 & 8) != 0 ? uiLayout.rankCoverSizeDp : 0, (r74 & 16) != 0 ? uiLayout.homeBlocks : null, (r74 & 32) != 0 ? uiLayout.playerControlSizeDp : 0, (r74 & 64) != 0 ? uiLayout.playerLyricFontSp : 0, (r74 & 128) != 0 ? uiLayout.lyricLineSpacingSp : 0, (r74 & 256) != 0 ? uiLayout.lyricPaddingHorizontalDp : 0, (r74 & 512) != 0 ? uiLayout.showPlayerQuality : false, (r74 & 1024) != 0 ? uiLayout.seekBarHeightDp : 0, (r74 & 2048) != 0 ? uiLayout.playerBackdropDim : 0.0f, (r74 & 4096) != 0 ? uiLayout.bearTheme : false, (r74 & 8192) != 0 ? uiLayout.catTheme : false, (r74 & 16384) != 0 ? uiLayout.whaleTheme : false, (r74 & 32768) != 0 ? uiLayout.ragdollTheme : false, (r74 & 65536) != 0 ? uiLayout.showBearHero : false, (r74 & 131072) != 0 ? uiLayout.showBearEmpty : false, (r74 & 262144) != 0 ? uiLayout.iconPack : null);
+                return copy3;
+            default:
+                AppSettings appSettings3 = (AppSettings) obj;
+                C3.l.f(appSettings3, "it");
+                copy4 = appSettings3.copy((r60 & 1) != 0 ? appSettings3.playQuality : null, (r60 & 2) != 0 ? appSettings3.playQualityCustomized : false, (r60 & 4) != 0 ? appSettings3.lowDataMode : false, (r60 & 8) != 0 ? appSettings3.fadeInOut : false, (r60 & 16) != 0 ? appSettings3.pauseOnUnplug : false, (r60 & 32) != 0 ? appSettings3.skipIntroSec : E3.a.g0(this.f10456o), (r60 & 64) != 0 ? appSettings3.autoNextOnError : false, (r60 & 128) != 0 ? appSettings3.keepAliveEnabled : false, (r60 & 256) != 0 ? appSettings3.rememberSpeed : false, (r60 & 512) != 0 ? appSettings3.speed : 0.0f, (r60 & 1024) != 0 ? appSettings3.repeatMode : null, (r60 & 2048) != 0 ? appSettings3.downloadQuality : null, (r60 & 4096) != 0 ? appSettings3.askQualityOnDownload : false, (r60 & 8192) != 0 ? appSettings3.downloadLyric : false, (r60 & 16384) != 0 ? appSettings3.showTranslation : false, (r60 & 32768) != 0 ? appSettings3.lyricFontSp : 0, (r60 & 65536) != 0 ? appSettings3.desktopLyrics : false, (r60 & 131072) != 0 ? appSettings3.desktopLyricsLocked : false, (r60 & 262144) != 0 ? appSettings3.desktopLyricsY : 0, (r60 & 524288) != 0 ? appSettings3.desktopLyricsColor : 0, (r60 & 1048576) != 0 ? appSettings3.lockScreenLyrics : false, (r60 & 2097152) != 0 ? appSettings3.lockScreenStyle : 0, (r60 & 4194304) != 0 ? appSettings3.playerStyle : null, (r60 & 8388608) != 0 ? appSettings3.themeMode : null, (r60 & 16777216) != 0 ? appSettings3.accentIndex : 0, (r60 & 33554432) != 0 ? appSettings3.uiPreset : null, (r60 & 67108864) != 0 ? appSettings3.uiCustomized : false, (r60 & 134217728) != 0 ? appSettings3.ui : null, (r60 & 268435456) != 0 ? appSettings3.appIcon : null, (r60 & 536870912) != 0 ? appSettings3.eqEnabled : false, (r60 & 1073741824) != 0 ? appSettings3.eqPreset : null, (r60 & Integer.MIN_VALUE) != 0 ? appSettings3.eqGains : null, (r61 & 1) != 0 ? appSettings3.eqPreamp : 0.0f, (r61 & 2) != 0 ? appSettings3.cacheLimitMb : 0, (r61 & 4) != 0 ? appSettings3.nickname : null, (r61 & 8) != 0 ? appSettings3.signature : null, (r61 & 16) != 0 ? appSettings3.avatarPath : null, (r61 & 32) != 0 ? appSettings3.bannerIndex : 0, (r61 & 64) != 0 ? appSettings3.searchSource : null, (r61 & 128) != 0 ? appSettings3.searchHistory : null, (r61 & 256) != 0 ? appSettings3.disabledSources : null, (r61 & 512) != 0 ? appSettings3.playerShortcuts : null);
+                return copy4;
+        }
+    }
+}

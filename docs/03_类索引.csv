@@ -1,0 +1,366 @@
+﻿原类名(FQN),还原后位置,推断职责,判断依据
+A2.W,A2.W,UI 组件/辅助类（推断）,
+E2.a,E2.a,UI 组件/辅助类（推断）,
+F1.C0156j,F1.PlaybackBroadcastReceiver,播放/锁屏相关广播接收器,
+G.C0188q,G.C0188q,UI 组件/辅助类（推断）,
+K.AbstractC0293z,K.AbstractC0293z,UI 组件/辅助类（推断）,
+L2.C,L2.C,UI 组件/辅助类（推断）,"界面文案 ""可用"" ""网络原图不可用，已切内置高清封面"""
+L2.C0337c,L2.CookieProvider,按域名提供 Cookie 的 provider,
+L2.D,L2.D,UI 组件/辅助类（推断）,
+N2.b,N2.b,UI 组件/辅助类（推断）,
+N3.C0412q,N3.LyricLineRenderer,歌词行渲染,
+O3.d,O3.d,悬浮窗权限申请与桌面歌词,"界面文案 ""请允许“显示在其他应用上层”，返回后再打开开关"" ""高清原图"" "" · 原图"""
+P0.c,P0.c,UI 组件/辅助类（推断）,
+a4.C0501v,a4.ShareCardBuilder,分享：生成分享文案与卡片,"界面文案 ""功能图标：「"" ""分享歌曲："" ""（来自琉璃音乐 · """
+com.liuli.music.App,com.liuli.music.App,应用入口 Application：初始化全局单例（ServiceLocator 的各仓储）,
+com.liuli.music.R,com.liuli.music.R,UI 组件/辅助类（推断）,
+com.liuli.music.data.AccountRepo,com.liuli.music.data.AccountRepo,平台账号池：Cookie 账号管理、默认账号、可用性状态,"界面文案 ""默认账号"" ""未测试"" ""账号 """
+com.liuli.music.data.AppIconPack,com.liuli.music.data.AppIconPack,UI 组件/辅助类（推断）,"界面文案 ""蓝鲸头像"" ""暖咖猫头像"" ""涂鸦猫头像"""
+com.liuli.music.data.AppSettings,com.liuli.music.data.AppSettings,全局设置模型（主题、音源开关、播放器样式等），持久化到 DataStore/SP,"界面文案 ""琉璃听众"" ""把喜欢的歌，都藏进琉璃里。"""
+com.liuli.music.data.AppearanceKt,com.liuli.music.data.AppearanceKt,UI 组件/辅助类（推断）,
+com.liuli.music.data.Banner,com.liuli.music.data.Banner,UI 组件/辅助类（推断）,
+com.liuli.music.data.Banner$$serializer,com.liuli.music.data.Banner$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.BaseStyle,com.liuli.music.data.BaseStyle,UI 组件/辅助类（推断）,"界面文案 ""默认"" ""纯黑"" ""暖调"""
+com.liuli.music.data.CacheRepo,com.liuli.music.data.CacheRepo,缓存统计与清理（歌曲/封面/整包）,
+com.liuli.music.data.CacheRepo$autoClean$2,com.liuli.music.data.CacheRepo$autoClean$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.CacheRepo$clear$2,com.liuli.music.data.CacheRepo$clear$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.CacheRepo$sizes$2,com.liuli.music.data.CacheRepo$sizes$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.CacheRepoKt,com.liuli.music.data.CacheRepoKt,UI 组件/辅助类（推断）,
+com.liuli.music.data.CacheSizes,com.liuli.music.data.CacheSizes,UI 组件/辅助类（推断）,
+com.liuli.music.data.Catalog,com.liuli.music.data.Catalog,UI 组件/辅助类（推断）,"界面文案 ""古风雅韵"" ""一曲琵琶 半城烟雨"" ""古风"""
+com.liuli.music.data.CookieAccount,com.liuli.music.data.CookieAccount,UI 组件/辅助类（推断）,"界面文案 ""未测试"""
+com.liuli.music.data.CookieAccount$$serializer,com.liuli.music.data.CookieAccount$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.DailyData,com.liuli.music.data.DailyData,UI 组件/辅助类（推断）,
+com.liuli.music.data.DailyData$$serializer,com.liuli.music.data.DailyData$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.DlState,com.liuli.music.data.DlState,UI 组件/辅助类（推断）,"界面文案 ""等待中"" ""下载中"" ""已完成"""
+com.liuli.music.data.DownloadRepo,com.liuli.music.data.DownloadRepo,下载队列：任务调度、进度、落盘与状态恢复,"界面文案 ""琉璃音乐"" ""/琉璃音乐"" ""无法在音乐目录创建文件"""
+com.liuli.music.data.DownloadRepo$run$1,com.liuli.music.data.DownloadRepo$run$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.DownloadRepo$start$1,com.liuli.music.data.DownloadRepo$start$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.DownloadTask,com.liuli.music.data.DownloadTask,UI 组件/辅助类（推断）,
+com.liuli.music.data.DownloadedSong,com.liuli.music.data.DownloadedSong,UI 组件/辅助类（推断）,
+com.liuli.music.data.DownloadedSong$$serializer,com.liuli.music.data.DownloadedSong$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeBlock,com.liuli.music.data.HomeBlock,UI 组件/辅助类（推断）,"界面文案 ""轮播横幅"" ""快捷入口"" ""每日推荐"""
+com.liuli.music.data.HomeRepo,com.liuli.music.data.HomeRepo,首页数据：Banner、分类歌单、每日推荐、榜单，含分阶段刷新,
+com.liuli.music.data.HomeRepo$loadCache$2,com.liuli.music.data.HomeRepo$loadCache$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$loadStyle$1,com.liuli.music.data.HomeRepo$loadStyle$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$refreshDaily$2,com.liuli.music.data.HomeRepo$refreshDaily$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$refreshGradually$1,com.liuli.music.data.HomeRepo$refreshGradually$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$refreshGradually$2$1,com.liuli.music.data.HomeRepo$refreshGradually$2$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$refreshGradually$2$2,com.liuli.music.data.HomeRepo$refreshGradually$2$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$refreshGradually$2$3,com.liuli.music.data.HomeRepo$refreshGradually$2$3,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$refreshGradually$2$4,com.liuli.music.data.HomeRepo$refreshGradually$2$4,UI 组件/辅助类（推断）,
+com.liuli.music.data.HomeRepo$section$1,com.liuli.music.data.HomeRepo$section$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.Http,com.liuli.music.data.Http,OkHttp 封装：统一 UA、Cookie 注入、挂起式请求,
+com.liuli.music.data.Http$get$1,com.liuli.music.data.Http$get$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.Http$getJson$1,com.liuli.music.data.Http$getJson$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.Http$postForm$1,com.liuli.music.data.Http$postForm$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.Http$postJson$1,com.liuli.music.data.Http$postJson$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.HttpKt,com.liuli.music.data.HttpKt,UI 组件/辅助类（推断）,
+com.liuli.music.data.IconKey,com.liuli.music.data.IconKey,UI 组件/辅助类（推断）,
+com.liuli.music.data.IconPack,com.liuli.music.data.IconPack,UI 组件/辅助类（推断）,"界面文案 ""海蓝鲸语"" ""暖咖手绘"" ""纸感晴蓝"""
+com.liuli.music.data.ImportedPlaylist,com.liuli.music.data.ImportedPlaylist,UI 组件/辅助类（推断）,
+com.liuli.music.data.JsonKt,com.liuli.music.data.JsonKt,UI 组件/辅助类（推断）,
+com.liuli.music.data.LauncherIcon,com.liuli.music.data.LauncherIcon,UI 组件/辅助类（推断）,
+com.liuli.music.data.LibraryData,com.liuli.music.data.LibraryData,UI 组件/辅助类（推断）,"界面文案 ""我喜欢的音乐"""
+com.liuli.music.data.LibraryRepo,com.liuli.music.data.LibraryRepo,曲库仓储：收藏夹、喜欢、播放列表持久化,"界面文案 ""新建收藏夹"""
+com.liuli.music.data.LibraryRepo$load$2,com.liuli.music.data.LibraryRepo$load$2,UI 组件/辅助类（推断）,"界面文案 ""我喜欢的音乐"""
+com.liuli.music.data.LibraryRepo$scheduleSave$1,com.liuli.music.data.LibraryRepo$scheduleSave$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.LoadStage,com.liuli.music.data.LoadStage,UI 组件/辅助类（推断）,"界面文案 ""正在翻开你的收藏夹"" ""正在读取上次的缓存"" ""正在挂上首页的小横幅"""
+com.liuli.music.data.LrcParser,com.liuli.music.data.LrcParser,LRC 解析器（含逐字歌词时间轴）,
+com.liuli.music.data.LyricLine,com.liuli.music.data.LyricLine,UI 组件/辅助类（推断）,
+com.liuli.music.data.LyricRepo,com.liuli.music.data.LyricRepo,歌词仓储：拉取 + 解析 + 缓存,
+com.liuli.music.data.LyricRepo$load$1,com.liuli.music.data.LyricRepo$load$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.LyricState,com.liuli.music.data.LyricState,UI 组件/辅助类（推断）,
+com.liuli.music.data.LyricText,com.liuli.music.data.LyricText,UI 组件/辅助类（推断）,
+com.liuli.music.data.MiniStyle,com.liuli.music.data.MiniStyle,UI 组件/辅助类（推断）,"界面文案 ""圆润条"" ""方形条"" ""悬浮条"""
+com.liuli.music.data.ModelsKt,com.liuli.music.data.ModelsKt,UI 组件/辅助类（推断）,"界面文案 ""%.1f亿"" ""%.1f万"""
+com.liuli.music.data.NavStyle,com.liuli.music.data.NavStyle,UI 组件/辅助类（推断）,"界面文案 ""玻璃一体"" ""悬浮卡片"" ""极简直条"""
+com.liuli.music.data.OriginTag,com.liuli.music.data.OriginTag,UI 组件/辅助类（推断）,"界面文案 ""原唱"" ""翻唱"" ""DJ/混音"""
+com.liuli.music.data.PlatformAccounts,com.liuli.music.data.PlatformAccounts,UI 组件/辅助类（推断）,
+com.liuli.music.data.PlayerShortcut,com.liuli.music.data.PlayerShortcut,UI 组件/辅助类（推断）,"界面文案 ""喜欢"" ""下载"" ""本地下载"""
+com.liuli.music.data.PlayerStyle,com.liuli.music.data.PlayerStyle,UI 组件/辅助类（推断）,"界面文案 ""黑胶唱片"" ""唱针 + 旋转黑胶唱片"" ""封面卡片"""
+com.liuli.music.data.PlaylistInfo,com.liuli.music.data.PlaylistInfo,UI 组件/辅助类（推断）,
+com.liuli.music.data.PlaylistInfo$$serializer,com.liuli.music.data.PlaylistInfo$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.PoolSnapshot,com.liuli.music.data.PoolSnapshot,UI 组件/辅助类（推断）,
+com.liuli.music.data.Quality,com.liuli.music.data.Quality,UI 组件/辅助类（推断）,"界面文案 ""标准"" ""较高"" ""极高"""
+com.liuli.music.data.RecommendEngine,com.liuli.music.data.RecommendEngine,推荐引擎：按收藏/风格挑选每日推荐与相似歌曲,
+com.liuli.music.data.RecommendEngine$buildDaily$1,com.liuli.music.data.RecommendEngine$buildDaily$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.RecommendEngine$buildDaily$page$1,com.liuli.music.data.RecommendEngine$buildDaily$page$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.RecommendEngine$buildDaily$page$2,com.liuli.music.data.RecommendEngine$buildDaily$page$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.RecommendEngine$buildDaily$page$3,com.liuli.music.data.RecommendEngine$buildDaily$page$3,UI 组件/辅助类（推断）,
+com.liuli.music.data.RecommendEngine$buildDaily$simi$1,com.liuli.music.data.RecommendEngine$buildDaily$simi$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.RecommendEngine$buildStyle$1,com.liuli.music.data.RecommendEngine$buildStyle$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.RecommendEngine$buildStyle$neteaseSongs$2,com.liuli.music.data.RecommendEngine$buildStyle$neteaseSongs$2,UI 组件/辅助类（推断）,
+com.liuli.music.data.RecommendEngine$buildStyle$page$1,com.liuli.music.data.RecommendEngine$buildStyle$page$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.RepeatMode,com.liuli.music.data.RepeatMode,UI 组件/辅助类（推断）,"界面文案 ""列表循环"" ""单曲循环"" ""随机播放"""
+com.liuli.music.data.ResolvedUrl,com.liuli.music.data.ResolvedUrl,UI 组件/辅助类（推断）,
+com.liuli.music.data.SearchPage,com.liuli.music.data.SearchPage,UI 组件/辅助类（推断）,
+com.liuli.music.data.SettingsRepo,com.liuli.music.data.SettingsRepo,UI 组件/辅助类（推断）,
+com.liuli.music.data.SettingsRepoKt,com.liuli.music.data.SettingsRepoKt,UI 组件/辅助类（推断）,
+com.liuli.music.data.Song,com.liuli.music.data.Song,歌曲模型（可序列化）：源、id、标题、歌手、封面、时长、extra,
+com.liuli.music.data.Song$$serializer,com.liuli.music.data.Song$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.Source,com.liuli.music.data.Source,音源枚举：网易云/QQ/酷狗/酷我/B站/咪咕/5sing/千千/汽水/本地,"界面文案 ""网易云音乐"" ""网易"" ""QQ音乐"""
+com.liuli.music.data.StyleDef,com.liuli.music.data.StyleDef,UI 组件/辅助类（推断）,
+com.liuli.music.data.ThemeMode,com.liuli.music.data.ThemeMode,UI 组件/辅助类（推断）,"界面文案 ""深色琉璃"" ""浅色琉璃"" ""跟随系统"""
+com.liuli.music.data.Timed,com.liuli.music.data.Timed,UI 组件/辅助类（推断）,
+com.liuli.music.data.Timed$$serializer,com.liuli.music.data.Timed$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.UiLayout,com.liuli.music.data.UiLayout,服务端下发的界面布局配置模型,
+com.liuli.music.data.UiLayout$$serializer,com.liuli.music.data.UiLayout$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.UiPreset,com.liuli.music.data.UiPreset,界面预设（成套主题外观）,"界面文案 ""海蓝鲸语"" ""静谧海蓝 · 蓝发鲸尾插画与柔光图标"" ""黑胶夜航"""
+com.liuli.music.data.UserPlaylist,com.liuli.music.data.UserPlaylist,UI 组件/辅助类（推断）,
+com.liuli.music.data.UserPlaylist$$serializer,com.liuli.music.data.UserPlaylist$$serializer,UI 组件/辅助类（推断）,
+com.liuli.music.data.VisualAssets,com.liuli.music.data.VisualAssets,UI 组件/辅助类（推断）,
+com.liuli.music.data.a,com.liuli.music.data.a,UI 组件/辅助类（推断）,
+com.liuli.music.data.b,com.liuli.music.data.b,UI 组件/辅助类（推断）,
+com.liuli.music.data.c,com.liuli.music.data.c,UI 组件/辅助类（推断）,
+com.liuli.music.data.d,com.liuli.music.data.d,UI 组件/辅助类（推断）,
+com.liuli.music.data.e,com.liuli.music.data.e,UI 组件/辅助类（推断）,
+com.liuli.music.data.f,com.liuli.music.data.f,UI 组件/辅助类（推断）,"界面文案 ""已切换「"" ""软件图标：「"" ""」（桌面稍后刷新）"""
+com.liuli.music.data.g,com.liuli.music.data.g,UI 组件/辅助类（推断）,
+com.liuli.music.data.h,com.liuli.music.data.h,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.BilibiliSource,com.liuli.music.data.source.BilibiliSource,B 站音源：cid 解析、音视频流提取,
+com.liuli.music.data.source.BilibiliSource$apiHeaders$1,com.liuli.music.data.source.BilibiliSource$apiHeaders$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.BilibiliSource$cookieHeader$1,com.liuli.music.data.source.BilibiliSource$cookieHeader$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.BilibiliSource$playlist$1,com.liuli.music.data.source.BilibiliSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.BilibiliSource$resolveCid$1,com.liuli.music.data.source.BilibiliSource$resolveCid$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.BilibiliSource$resolveUrl$1,com.liuli.music.data.source.BilibiliSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.BilibiliSource$resolveUrl$Cand,com.liuli.music.data.source.BilibiliSource$resolveUrl$Cand,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.BilibiliSource$search$1,com.liuli.music.data.source.BilibiliSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.CookieTestResult,com.liuli.music.data.source.CookieTestResult,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.CookieTester,com.liuli.music.data.source.CookieTester,Cookie 可用性测试,"界面文案 ""晴天"" ""通道可用 · 含 "" ""搜索接口带 Cookie 返回正常（status="""
+com.liuli.music.data.source.CookieTester$test$2,com.liuli.music.data.source.CookieTester$test$2,UI 组件/辅助类（推断）,"界面文案 ""Cookie 为空"" ""先粘贴完整 Cookie 再测试"" ""未知平台"""
+com.liuli.music.data.source.FivesingSource,com.liuli.music.data.source.FivesingSource,5sing 原创音源适配,
+com.liuli.music.data.source.FivesingSource$cover$1,com.liuli.music.data.source.FivesingSource$cover$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.FivesingSource$fetchMeta$1,com.liuli.music.data.source.FivesingSource$fetchMeta$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.FivesingSource$lyric$1,com.liuli.music.data.source.FivesingSource$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.FivesingSource$playlist$1,com.liuli.music.data.source.FivesingSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.FivesingSource$resolveUrl$1,com.liuli.music.data.source.FivesingSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.FivesingSource$search$1,com.liuli.music.data.source.FivesingSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource,com.liuli.music.data.source.KugouSource,酷狗音源适配,"界面文案 ""酷狗歌单"" ""这个酷狗分享链接暂时解析不了，可以在酷狗里复制“歌单链接”再试"""
+com.liuli.music.data.source.KugouSource$collectionPlaylist$1,com.liuli.music.data.source.KugouSource$collectionPlaylist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource$cover$1,com.liuli.music.data.source.KugouSource$cover$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource$lyric$1,com.liuli.music.data.source.KugouSource$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource$playlist$1,com.liuli.music.data.source.KugouSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource$resolveUrl$1,com.liuli.music.data.source.KugouSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource$search$1,com.liuli.music.data.source.KugouSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource$songInfo$1,com.liuli.music.data.source.KugouSource$songInfo$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KugouSource$trackerUrl$1,com.liuli.music.data.source.KugouSource$trackerUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KuwoSource,com.liuli.music.data.source.KuwoSource,酷我音源适配,
+com.liuli.music.data.source.KuwoSource$cover$1,com.liuli.music.data.source.KuwoSource$cover$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KuwoSource$lyric$1,com.liuli.music.data.source.KuwoSource$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KuwoSource$playlist$1,com.liuli.music.data.source.KuwoSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KuwoSource$resolveUrl$1,com.liuli.music.data.source.KuwoSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KuwoSource$search$1,com.liuli.music.data.source.KuwoSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.KuwoSource$songInfoAndLrc$1,com.liuli.music.data.source.KuwoSource$songInfoAndLrc$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.MiguSource,com.liuli.music.data.source.MiguSource,咪咕音源适配,
+com.liuli.music.data.source.MiguSource$lyric$1,com.liuli.music.data.source.MiguSource$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.MiguSource$playlist$1,com.liuli.music.data.source.MiguSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.MiguSource$resolveUrl$1,com.liuli.music.data.source.MiguSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.MiguSource$search$1,com.liuli.music.data.source.MiguSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.MusicSource,com.liuli.music.data.source.MusicSource,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource,com.liuli.music.data.source.NeteaseSource,网易云音源：weapi 加密、搜索、歌单、歌词、播放地址,"界面文案 ""网易云歌单"" ""歌单不存在、已删除或是私密歌单"""
+com.liuli.music.data.source.NeteaseSource$banners$1,com.liuli.music.data.source.NeteaseSource$banners$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$hotSearch$1,com.liuli.music.data.source.NeteaseSource$hotSearch$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$lyric$1,com.liuli.music.data.source.NeteaseSource$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$playlist$1,com.liuli.music.data.source.NeteaseSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$playlistMeta$1,com.liuli.music.data.source.NeteaseSource$playlistMeta$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$resolveUrl$1,com.liuli.music.data.source.NeteaseSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$search$1,com.liuli.music.data.source.NeteaseSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$simiSongs$1,com.liuli.music.data.source.NeteaseSource$simiSongs$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$songDetails$1,com.liuli.music.data.source.NeteaseSource$songDetails$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$topPlaylists$1,com.liuli.music.data.source.NeteaseSource$topPlaylists$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$toplists$1,com.liuli.music.data.source.NeteaseSource$toplists$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.NeteaseSource$weapi$1,com.liuli.music.data.source.NeteaseSource$weapi$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QQSource,com.liuli.music.data.source.QQSource,QQ 音源适配,"界面文案 ""QQ音乐歌单"" ""QQ 歌单不存在或无权访问"""
+com.liuli.music.data.source.QQSource$legacySearch$1,com.liuli.music.data.source.QQSource$legacySearch$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QQSource$lyric$1,com.liuli.music.data.source.QQSource$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QQSource$playlist$1,com.liuli.music.data.source.QQSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QQSource$resolveUrl$1,com.liuli.music.data.source.QQSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QQSource$search$1,com.liuli.music.data.source.QQSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QianqianSource,com.liuli.music.data.source.QianqianSource,千千音源适配,
+com.liuli.music.data.source.QianqianSource$lyric$1,com.liuli.music.data.source.QianqianSource$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QianqianSource$playlist$1,com.liuli.music.data.source.QianqianSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QianqianSource$resolveUrl$1,com.liuli.music.data.source.QianqianSource$resolveUrl$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QianqianSource$search$1,com.liuli.music.data.source.QianqianSource$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.QishuiSource,com.liuli.music.data.source.QishuiSource,汽水音乐音源（无公开播放接口，播放时匹配同名歌曲）,"界面文案 ""汽水音乐歌单"" ""汽水音乐分享页解析失败，请确认链接是“分享歌单”复制出来的"""
+com.liuli.music.data.source.QishuiSource$playlist$1,com.liuli.music.data.source.QishuiSource$playlist$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager,com.liuli.music.data.source.SourceManager,音源调度中心：聚合搜索、播放地址解析、歌单导入、备用源匹配,"界面文案 "" 已在设置中暂停，请先到设置启用"""
+com.liuli.music.data.source.SourceManager$cover$1,com.liuli.music.data.source.SourceManager$cover$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$findAlternative$1,com.liuli.music.data.source.SourceManager$findAlternative$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$findAlternative$page$1,com.liuli.music.data.source.SourceManager$findAlternative$page$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$importFromShare$1,com.liuli.music.data.source.SourceManager$importFromShare$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$lyric$1,com.liuli.music.data.source.SourceManager$lyric$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$resolve$1,com.liuli.music.data.source.SourceManager$resolve$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$search$1,com.liuli.music.data.source.SourceManager$search$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$search$page0$1,com.liuli.music.data.source.SourceManager$search$page0$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$search$page0$1$extraJobs$1$1,com.liuli.music.data.source.SourceManager$search$page0$1$extraJobs$1$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$search$page0$1$loggedJobs$1$1,com.liuli.music.data.source.SourceManager$search$page0$1$loggedJobs$1$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$search$page0$1$otherJobs$1$1,com.liuli.music.data.source.SourceManager$search$page0$1$otherJobs$1$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.SourceManager$search$page0$1$primaryJobs$1$1,com.liuli.music.data.source.SourceManager$search$page0$1$primaryJobs$1$1,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.Text,com.liuli.music.data.source.Text,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.Weapi,com.liuli.music.data.source.Weapi,网易云 weapi 参数加密,
+com.liuli.music.data.source.a,com.liuli.music.data.source.a,UI 组件/辅助类（推断）,
+com.liuli.music.data.source.b,com.liuli.music.data.source.b,UI 组件/辅助类（推断）,"界面文案 ""已创建并收藏"" ""琉璃听众"""
+com.liuli.music.player.PlaybackService,com.liuli.music.player.PlaybackService,Media3 前台播放服务,
+com.liuli.music.ui.LockScreenActivity,com.liuli.music.ui.LockScreenActivity,锁屏/桌面歌词 Activity,"界面文案 ""灵动插画"" ""黑胶歌词"" ""杂志诗笺"""
+com.liuli.music.ui.MainActivity,com.liuli.music.ui.MainActivity,主 Activity：setContent → AppTheme → MainScreen,
+com.liuli.music.ui.WebLoginActivity,com.liuli.music.ui.WebLoginActivity,网页登录：WebView 抓 Cookie,"界面文案 ""网易云音乐"" ""QQ音乐"" ""酷狗音乐"""
+e1.AbstractC0672c,e1.AvatarComponents,头像组件集合,"界面文案 ""头像"""
+e3.d,e3.d,空状态插画集合,"界面文案 ""空状态插画"""
+e3.f,e3.f,下载任务列表,"界面文案 ""下载任务"" ""完成 · "" ""失败"""
+e3.g,e3.g,通用 UI 组件集合,
+e4.AbstractC0691c,e4.PlaylistImportScreen,导入歌单页（粘贴分享链接）,"界面文案 ""导入歌单"" ""歌单页 → 分享 → 复制链接（163cn.tv 短链也可以）"" ""歌单页 → 分享 → 复制链接"""
+e4.l,e4.l,主题风格列表（深海鲸语/暖咖手绘/灰白涂鸦）,"界面文案 ""深海鲸语 · 静听时光"" ""暖咖手绘 · 悠闲旋律"" ""灰白涂鸦 · 偷闲听歌"""
+i3.C0833b,i3.C0833b,UI 组件/辅助类（推断）,
+i3.AbstractC0835d,i3.ServiceLocator,全局依赖容器 ServiceLocator（AccountRepo/Http/SettingsRepo/LibraryRepo…）,
+j3.AbstractC0851B,j3.AbstractC0851B,UI 组件/辅助类（推断）,
+j3.AbstractC0869p,j3.AbstractC0869p,UI 组件/辅助类（推断）,
+j3.C0858e,j3.C0858e,UI 组件/辅助类（推断）,
+j3.C0860g,j3.C0860g,UI 组件/辅助类（推断）,
+j3.C0867n,j3.C0867n,UI 组件/辅助类（推断）,
+j3.C0868o,j3.PlaybackController,播放控制逻辑（上下曲、进度、模式）,
+j3.C0872s,j3.PlaybackErrorHandler,播放失败原因处理与提示,"界面文案 ""歌曲"" ""》播放失败："""
+j3.C0850A,j3.PlaybackQueue,播放队列与当前曲目状态,
+j3.t,j3.t,UI 组件/辅助类（推断）,
+j3.x,j3.x,睡眠定时：N 分钟后停止播放,"界面文案 "" 分钟后，播完当前歌曲停止"" "" 分钟后停止播放"""
+j3.z,j3.z,UI 组件/辅助类（推断）,
+k3.C0898I,k3.C0898I,UI 组件/辅助类（推断）,
+k3.C0901L,k3.C0901L,UI 组件/辅助类（推断）,
+k3.C0902M,k3.C0902M,UI 组件/辅助类（推断）,
+k3.C0907S,k3.C0907S,UI 组件/辅助类（推断）,
+k3.C0911a,k3.C0911a,UI 组件/辅助类（推断）,
+k3.C0919i,k3.C0919i,后台保活、锁屏歌词开关的提示,"界面文案 ""已开启后台防杀保护"" ""已关闭后台防杀保护"" ""已开启主题锁屏歌词"""
+k3.C0922l,k3.C0922l,分类/我的入口页（风格推荐、全部分类、账号与登录）,"界面文案 ""风格推荐"" ""全部分类"" ""账号与登录"""
+k3.C0924n,k3.C0924n,UI 组件/辅助类（推断）,
+k3.C0926p,k3.C0926p,UI 组件/辅助类（推断）,
+k3.C0927q,k3.C0927q,UI 组件/辅助类（推断）,
+k3.C0936z,k3.C0936z,UI 组件/辅助类（推断）,
+k3.C0918h,k3.UiActionDispatcher,通用点击动作分派器（按 id 分派搜索/跳转/开关）,"实现 B3.a(Function0)，switch 分支为 search/settings/navigate；原名 CompanionGreeting 有误，已复核修正"
+k3.C0896G,k3.LikeAction,「喜欢」按钮及其状态切换,"界面文案 ""喜欢"""
+k3.AbstractC0892C,k3.MainScreen,主界面骨架：底部导航「发现 / 分类 / 我的」+ 各 Tab 内容,"界面文案 ""发现"" ""分类"" ""我的"""
+k3.C0905P,k3.PlayPauseButton,播放/暂停按钮（含无障碍描述）,"界面文案 ""播放/暂停"""
+k3.C0921k,k3.PlaylistDetailScreen,歌单详情页：曲目列表、来源标记（· 导入自）、一键测试/导入,"界面文案 "" 首"" "" · 导入自"" ""测试中…"""
+k3.C0923m,k3.RankingSection,首页排行榜入口卡片,"界面文案 ""排行榜"""
+k3.W,k3.W,收藏夹预览（「预览前 100 首…」）,"界面文案 ""预览前 100 首，保存后可查看全部 "" "" 首"" ""我的收藏夹"""
+k3.X,k3.X,UI 组件/辅助类（推断）,
+k3.Y,k3.Y,UI 组件/辅助类（推断）,
+k3.Z,k3.Z,UI 组件/辅助类（推断）,
+k3.b0,k3.b0,UI 组件/辅助类（推断）,
+k3.e0,k3.e0,MainActivity 的根 composable（主题 + 主界面）,
+k3.o0,k3.o0,UI 组件/辅助类（推断）,
+k3.w0,k3.w0,下载动作：加入下载队列/已下载提示,"界面文案 ""已经下载过啦"" ""已加入下载："" "" 首（"""
+l3.AbstractC0981x,l3.AbstractC0981x,UI 组件/辅助类（推断）,
+l3.C0955A,l3.C0955A,UI 组件/辅助类（推断）,
+l3.C0959a0,l3.C0959a0,UI 组件/辅助类（推断）,
+l3.C0962d,l3.C0962d,主题名列表（暖咖小猫/晴空晨曦/海蓝鲸语）,"界面文案 ""暖咖小猫"" ""晴空晨曦"" ""海蓝鲸语"""
+l3.C0963e,l3.C0963e,UI 组件/辅助类（推断）,
+l3.C0964f,l3.C0964f,UI 组件/辅助类（推断）,
+l3.C0972n,l3.C0972n,UI 组件/辅助类（推断）,
+l3.C0978u,l3.C0978u,UI 组件/辅助类（推断）,
+l3.C0957C,l3.CookieAddAction,粘贴 Cookie 并添加账号,"界面文案 ""请先粘贴 Cookie"" "" 已添加 """
+l3.C0983z,l3.DownloadedToastAction,「已下载到本地」提示,"界面文案 ""已下载到本地"""
+l3.E,l3.E,批量下载提示,"界面文案 ""这些歌已经下载过啦"" ""已加入下载："" "" 首（"""
+l3.F,l3.F,UI 组件/辅助类（推断）,
+l3.I,l3.I,UI 组件/辅助类（推断）,
+l3.J,l3.J,加入播放队列提示,"界面文案 ""已添加到下一首"" ""已加入播放队列"""
+l3.K,l3.K,UI 组件/辅助类（推断）,
+l3.L,l3.L,UI 组件/辅助类（推断）,
+l3.N,l3.N,UI 组件/辅助类（推断）,
+l3.O,l3.O,UI 组件/辅助类（推断）,
+l3.Q,l3.Q,UI 组件/辅助类（推断）,
+l3.S,l3.S,UI 组件/辅助类（推断）,
+l3.T,l3.T,UI 组件/辅助类（推断）,
+l3.V,l3.V,UI 组件/辅助类（推断）,
+l3.Y,l3.Y,UI 组件/辅助类（推断）,
+l3.b0,l3.b0,音源可用性检测,"界面文案 ""可用"""
+l3.c0,l3.c0,收藏到收藏夹提示,"界面文案 ""已收藏到「"""
+l3.e0,l3.e0,歌曲/歌单列表区块,"界面文案 "" 首"""
+l3.f0,l3.f0,主题快捷切换,"界面文案 ""自定义 · "" ""一键快捷切换主题"" ""功能 """
+l3.h0,l3.h0,定时停止与自动轮换,"界面文案 ""取消定时"" ""自动轮换"""
+l3.k0,l3.k0,均衡器面板：10 段参量 + 前级,"界面文案 ""10 段参量均衡（dB）"" ""重置归零"" ""前级"""
+l3.l0,l3.l0,均衡器进阶面板：展开手动微调,"界面文案 ""自定义均衡调节"" ""点击收起 10 段参量与前级滑块"" ""展开手动微调 10 段频点与前级增益"""
+l3.s0,l3.s0,UI 组件/辅助类（推断）,
+l3.t0,l3.t0,UI 组件/辅助类（推断）,
+l3.u0,l3.u0,UI 组件/辅助类（推断）,"界面文案 ""暖咖小猫"" ""晴空晨曦"" ""海蓝鲸语"""
+l3.v0,l3.v0,UI 组件/辅助类（推断）,
+l3.w0,l3.w0,账号与登录页：账号池、网页验证码登录、Cookie 粘贴与测试,"界面文案 ""网易云音乐"" ""QQ音乐"" ""酷狗音乐"""
+l4.k,l4.k,桌面图标一键切换,"界面文案 ""已一键切换「"""
+m3.A0,m3.A0,UI 组件/辅助类（推断）,"界面文案 ""封面"""
+m3.C1100m0,m3.AboutSettingsSection,关于与重置：默认快捷栏、版本信息,"界面文案 ""已恢复默认快捷栏"" ""已清空"" ""当前版本：v1.1.8（第 18 次更新）"""
+m3.AbstractC1065a1,m3.AbstractC1065a1,UI 组件/辅助类（推断）,
+m3.AbstractC1067b0,m3.AbstractC1067b0,UI 组件/辅助类（推断）,
+m3.C1096l,m3.AppearanceSettingsSection,外观设置分区：主题模式、主题色、底部导航风格、图标包,"界面文案 ""主题模式"" ""主题色（自动同步图标配色）"" ""底部导航风格"""
+m3.a2,m3.AudioQualitySettingsSection,播放音质设置（含均衡器入口）,"界面文案 ""在线播放音质"" ""自定义"" ""关闭"""
+m3.B1,m3.B1,UI 组件/辅助类（推断）,
+m3.C1115r1,m3.BackgroundSettingsSection,个人页背景设置（相册选图、双图渐变）,"界面文案 ""点头像从相册选择"" ""竖屏全屏双图背景（滑动渐变切换）"" ""歌曲"""
+m3.C1071c1,m3.C1071c1,UI 组件/辅助类（推断）,
+m3.C1077e1,m3.C1077e1,UI 组件/辅助类（推断）,
+m3.C1078f,m3.C1078f,UI 组件/辅助类（推断）,"界面文案 ""已还原「"" ""桌面歌词已锁定（点击穿透）"" ""桌面歌词已解锁，可拖动位置"""
+m3.C1082g0,m3.C1082g0,歌单列表区块（共 N 首；汽水提示）,"界面文案 ""共 "" "" 首"" ""汽水音乐没有公开播放接口：歌曲会在播放 / 下载时自动匹配到其它平台的同名歌曲。"""
+m3.C1085h0,m3.C1085h0,UI 组件/辅助类（推断）,
+m3.C1087i,m3.C1087i,UI 组件/辅助类（推断）,
+m3.C1088i0,m3.C1088i0,UI 组件/辅助类（推断）,"界面文案 ""解析失败"""
+m3.C1090j,m3.C1090j,UI 组件/辅助类（推断）,
+m3.C1093k,m3.C1093k,UI 组件/辅助类（推断）,
+m3.C1102n,m3.C1102n,UI 组件/辅助类（推断）,
+m3.C1104n1,m3.C1104n1,UI 组件/辅助类（推断）,
+m3.C1106o0,m3.C1106o0,UI 组件/辅助类（推断）,
+m3.C1108p,m3.C1108p,UI 组件/辅助类（推断）,
+m3.C1110p1,m3.C1110p1,UI 组件/辅助类（推断）,
+m3.C1117s0,m3.C1117s0,UI 组件/辅助类（推断）,
+m3.C1118s1,m3.C1118s1,UI 组件/辅助类（推断）,
+m3.C1120t0,m3.C1120t0,UI 组件/辅助类（推断）,
+m3.C1128w,m3.C1128w,UI 组件/辅助类（推断）,
+m3.C1130w1,m3.C1130w1,UI 组件/辅助类（推断）,
+m3.C1131x,m3.C1131x,UI 组件/辅助类（推断）,
+m3.C1134y,m3.C1134y,UI 组件/辅助类（推断）,
+m3.C1135y0,m3.C1135y0,UI 组件/辅助类（推断）,
+m3.C1138z0,m3.C1138z0,UI 组件/辅助类（推断）,
+m3.g2,m3.ClearAllCacheAction,清理全部缓存,"界面文案 ""缓存已全部清理，首页会重新加载"""
+m3.f2,m3.ClearCoverCacheAction,清理封面缓存,"界面文案 ""封面缓存已清理"""
+m3.e2,m3.ClearSongCacheAction,清理歌曲缓存,"界面文案 ""歌曲缓存已清理"""
+m3.D0,m3.D0,保存封面原图到相册,"界面文案 ""封面原图已保存到相册（Pictures/琉璃音乐）"" ""保存失败，请检查网络或存储空间"""
+m3.C1092j1,m3.DeletePlaylistDialog,删除收藏夹确认弹窗,"界面文案 ""确定删除「"" ""」吗？里面的 "" "" 首歌会从这个收藏夹移除（已下载的文件不受影响）。"""
+m3.E0,m3.E0,UI 组件/辅助类（推断）,
+m3.K,m3.K,UI 组件/辅助类（推断）,
+m3.K0,m3.K0,UI 组件/辅助类（推断）,
+m3.K1,m3.K1,UI 组件/辅助类（推断）,
+m3.L0,m3.L0,UI 组件/辅助类（推断）,
+m3.C1136y1,m3.ListeningStatsSection,听歌统计：听歌小时、喜欢、收藏夹,"界面文案 ""听歌小时"" ""喜欢"" ""收藏夹"""
+m3.M0,m3.M0,UI 组件/辅助类（推断）,
+m3.N0,m3.N0,UI 组件/辅助类（推断）,
+m3.N1,m3.N1,UI 组件/辅助类（推断）,
+m3.AbstractC1074d1,m3.NowPlayingScreen,正在播放页：封面、歌词、喜欢/收藏、关闭,"界面文案 ""歌词加载中…"" ""纯音乐 / 暂无歌词 · 点击查看歌词"" ""正在加载原图…"""
+m3.O0,m3.O0,UI 组件/辅助类（推断）,
+m3.O1,m3.O1,UI 组件/辅助类（推断）,
+m3.P,m3.P,UI 组件/辅助类（推断）,"界面文案 ""这首歌暂时打不开"""
+m3.P0,m3.P0,UI 组件/辅助类（推断）,
+m3.C1099m,m3.PlayerStyleSettingsSection,播放器外观设置：底色风格、迷你播放条、极光光晕,"界面文案 ""底色风格"" ""迷你播放条形态"" ""动态极光光晕"""
+m3.Q,m3.Q,UI 组件/辅助类（推断）,
+m3.Q0,m3.Q0,UI 组件/辅助类（推断）,
+m3.S0,m3.S0,UI 组件/辅助类（推断）,
+m3.S1,m3.S1,UI 组件/辅助类（推断）,
+m3.R1,m3.SearchFailedState,搜索失败占位,"界面文案 ""搜索失败"""
+m3.C1125v,m3.SearchSourceSettings,搜索源设置：启停各平台,"界面文案 ""已启用 "" ""已暂停 "" ""至少保留 1 个已启用的搜索源"""
+m3.C1133x1,m3.SettingsScreen,设置页主体（编辑资料、各设置分区入口）,"界面文案 ""编辑资料"" ""设置"""
+m3.Q1,m3.SourceScopeSelector,搜索范围选择：已启用平台 / 全部平台 / 全部已启用,"界面文案 ""已启用平台（优先已登录）"" ""全部平台（优先已登录）"" ""全部已启用"""
+m3.T,m3.T,每日推荐分区（首页）,"界面文案 ""每日推荐"" ""根据你的收藏慢慢挑选中…"" ""播放 """
+m3.T0,m3.T0,UI 组件/辅助类（推断）,
+m3.T1,m3.T1,UI 组件/辅助类（推断）,
+m3.C1081g,m3.ThemePickerScreen,主题选择页：一键主题 + 微调入口,"界面文案 ""当前：自定义（基于「"" ""当前主题："" ""精选 5 套一键主题，也可在下方快速微调常用项。"""
+m3.U,m3.U,UI 组件/辅助类（推断）,
+m3.V,m3.V,UI 组件/辅助类（推断）,
+m3.W,m3.W,主题插画预览,"界面文案 ""海蓝鲸语主题插画"" ""暖咖小猫主题插画"" ""奶油小熊主题插画"""
+m3.X,m3.X,UI 组件/辅助类（推断）,
+m3.Y,m3.Y,加载中/排队中占位,"界面文案 ""正在加载…"" ""排队加载中，稍等一下就来"""
+m3.Y1,m3.Y1,UI 组件/辅助类（推断）,
+m3.Z,m3.Z,官方榜单分区,"界面文案 ""官方榜单"""
+m3.Z1,m3.Z1,UI 组件/辅助类（推断）,
+m3.h2,m3.h2,UI 组件/辅助类（推断）,
+m3.r,m3.r,加载失败占位,"界面文案 ""加载失败"""
+n3.AbstractC1160e,n3.AbstractC1160e,UI 组件/辅助类（推断）,
+n3.AbstractC1161f,n3.AppTheme,主题包装 AppTheme：主题模式、主题色、界面配置、内容槽,"界面文案 ""海鲸蓝"" ""暖咖棕"" ""晴空蓝"""
+p3.AbstractC1291E,p3.AbstractC1291E,启动页与通用工具（首次启动提示、返回栈等）,"界面文案 ""琉璃音乐"" ""第一次打开要多等一会儿，之后都会秒开哦"" ""上一页"""
+u1.J,u1.J,UI 组件/辅助类（推断）,
+w2.z,w2.z,UI 组件/辅助类（推断）,
+z2.O0,z2.O0,UI 组件/辅助类（推断）,

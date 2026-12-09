@@ -1,0 +1,84 @@
+﻿原Java文件,Kotlin文件,改写方式,未还原点数量,备注
+AccountRepo.java,AccountRepo.kt,手工,0,账号仓库：rename/setStatus/set 三个 mutate 事务由 AccountRepo$rename$1/setStatus$1/set$1 内联；K3.o.B0 经 libs/K3/o.java L28-L36 证为 removePrefix；b.kt 交叉引用 b/smali 的三处合成桥已按 AccountRepo.smali L222/L336/L346 对齐；v6：companion 补回 5 个 @JvmStatic public static synthetic 桥 a/b/c/e/f（对应 remove/setStatus/activate/set/rename 的 $lambda$，依据 AccountRepo.smali L97-105/L222-230/L232-240/L336-344/L346-354），供 a.kt/b.kt 分派器静态调用；属原字节码有、Kotlin 重建丢失的还原补缺，非新造 API，编译错误清零。
+AppIconPack.java,AppIconPack.kt,自动,0,应用图标包枚举/数据类：字段与描述符一致，无语义缺口
+AppSettings.java,AppSettings.kt,手工,0,42 字段设置数据类：字段序/SerialName/默认值/可空性经 AppSettings$$serializer.smali L39-L233、L245-L470、L472-L1843 与 Java 合成构造 L532-L666 三方核对一致，0 处字段改动
+AppearanceKt.java,AppearanceKt.kt,自动,0,外观顶层工具：emptyList()/listOf() 已替代 p3 混淆集合工厂；无待判定语义
+Banner.java,Banner.kt,自动,0,轮播图数据类：@Serializable 4 字段按描述符顺序、均必填非空
+BaseStyle.java,BaseStyle.kt,自动,0,基础样式枚举：取值与 l0/a.smali 一致
+CacheRepo.java,CacheRepo.kt,手工,0,缓存仓库：sizes/autoClean/clear 三个 suspend 由 CacheRepo$sizes$2/$autoClean$2/$clear$2 内联；clearImageCache 按 clear$2 L270-L314 还原为内存 N2.j.a() + 磁盘 T2.d 两路清理；j3.C0854a 经 App.java L60/L82 证为应用侧 Media3 SimpleCache 封装（保留 FQN）；v6：autoClean 改 settings.getValue()、clear 的 k(key as String) 修类型；companion 补 a(File):Boolean 静态桥（转 dirSize$lambda$0=file.isFile），编译错误清零。
+CacheRepoKt.java,CacheRepoKt.kt,手工,0,缓存工具顶层函数：无待判定语义
+CacheSizes.java,CacheSizes.kt,自动,0,缓存容量数据类：字段与描述符一致
+Catalog.java,Catalog.kt,手工,0,首页目录聚合：分组结构由 Catalog.java 与 Catalog$1..$N 还原；o3.j 已换 kotlin.Pair
+CookieAccount.java,CookieAccount.kt,自动,0,账号 Cookie 数据类：字段与描述符一致
+DailyData.java,DailyData.kt,自动,0,每日推荐结果数据类：三字段 (date
+DlState.java,DlState.kt,自动,0,下载状态枚举：取值与 DownloadRepo.smali 的 sget 一致
+DownloadRepo.java,DownloadRepo.kt,手工,0,下载仓库核心：run 按 DownloadRepo.smali L818-L2108 逐段还原（label0 解析→label1 落盘 64KB 缓冲/250ms 节流/contentLength→label2 歌词收尾+落库+DONE 文案）；异常终端先 abort 再 FAILED、CancellationException 重抛；经复核全类无 .tmp 改名、无 B1.u 缓存写入、run 内无重试（重试在独立 retry(id)）；v6：补 kotlin.coroutines.coroutineContext import；finish 动作改 ShareCardBuilder 包 lambda；companion 补 b(repo，resolver，uri) 桥（转 openOutput$lambda$20，resolver.delete 失败静默），编译错误清零。
+DownloadTask.java,DownloadTask.kt,自动,0,下载任务数据类：字段与描述符一致
+DownloadedSong.java,DownloadedSong.kt,自动,0,已下载歌曲数据类：字段与描述符一致
+HomeBlock.java,HomeBlock.kt,自动,0,首页区块模型：字段与描述符一致
+HomeRepo.java,HomeRepo.kt,手工,0,首页仓库：refreshGradually 按 HomeRepo.smali 还原为顺序编排（主方法无 launch/async/select），5 阶段 lock→banners(TTL 6h)→cats(12h)→toplists(6h)→daily(仅 force 或 date≠今天)→hot(1h)，段间 delay=hadCache?900:120 且仅在实际网络拉取后执行；四子协程 $2$1..$4 顺序 await
+Http.java,Http.kt,手工,0,"HTTP 门面：resolvePage 恢复 Pair<String,String>（first=response.request.url 最终 URL、second=HTML body），调用方同步改造；OkHttp 链按 e4/i4/M2 映射还原为 newCall/execute/enqueue/isSuccessful/body.string()；v6：JsonKt 门面归零；okhttp 4.12 的 FormBody 双 list internal 构造改 FormBody.Builder、不存在的 HttpUrl.b 改公开 canonicalize；catch 异常路径补 response.close()+addSuppressed，编译错误清零。"
+HttpKt.java,HttpKt.kt,自动,0,HTTP 顶层工具：无待判定语义
+IconKey.java,IconKey.kt,自动,0,图标键模型：字段与描述符一致
+IconPack.java,IconPack.kt,自动,0,图标包模型：字段与描述符一致
+ImportedPlaylist.java,ImportedPlaylist.kt,自动,0,导入歌单数据类：字段与描述符一致
+JsonKt.java,JsonKt.kt,手工,0,JSON 工具与全局 Json 实例：appJson 由 JsonKt.smali <clinit> L11-L291 的 16 个配置字段 + AppJson$lambda$0 L293-L317 的 5 个布尔覆写逐字段还原，以公开 Json(from=Json.Default){} DSL 承载（b4.q 为空壳、b4.k/b4.q 为 internal，无公开两参构造）；walkObjects/parseJson/stripJsonp 按 smali 逐行还原
+LauncherIcon.java,LauncherIcon.kt,手工,0,启动图标模型：字段与描述符一致
+LibraryData.java,LibraryData.kt,手工,0,曲库持久化数据类：8 字段序/SerialName/默认值经 LibraryData$$serializer.smali L39-L95/L107-L172/L174-L380 与 Java 合成构造核对一致；内置「我喜欢的音乐」默认歌单与 smali 回填一致
+LibraryRepo.java,LibraryRepo.kt,手工,0,曲库仓库：LIKED_ID 与收藏/歌单逻辑按 LibraryRepo.smali 还原；协程类型已换 CoroutineScope/Job/Mutex；v6：companion 补齐 5 个 static synthetic 桥 a/f/j（上批）与 d/i（本轮，依据 LibraryRepo.smali L1012-1020/L1141-1149），分别转发 clearRecent/addListen/renamePlaylist/removeFromPlaylist/addToPlaylist 的 $lambda$，编译错误清零。
+LoadStage.java,LoadStage.kt,自动,0,加载阶段枚举：取值与 HomeRepo 状态机一致
+LrcParser.java,LrcParser.kt,手工,0,歌词解析：LRC 时间标签/[ar][ti] 元数据解析按 LrcParser.smali 还原
+LyricLine.java,LyricLine.kt,自动,0,歌词行模型：字段与描述符一致
+LyricRepo.java,LyricRepo.kt,手工,0,歌词仓库：取词/缓存逻辑按 LyricRepo.smali 还原；协程类型已换 CoroutineScope/Job
+LyricState.java,LyricState.kt,手工,0,歌词状态模型：字段与描述符一致
+LyricText.java,LyricText.kt,自动,0,歌词文本模型：字段与描述符一致
+MiniStyle.java,MiniStyle.kt,自动,0,迷你播放器样式模型：字段与描述符一致
+ModelsKt.java,ModelsKt.kt,手工,0,模型层顶层工具：无待判定语义
+NavStyle.java,NavStyle.kt,自动,0,导航样式模型：字段与描述符一致
+OriginTag.java,OriginTag.kt,手工,0,来源标签模型：字段与描述符一致
+PlatformAccounts.java,PlatformAccounts.kt,手工,0,平台账号集合：buildList/buildMap 已替代 e4.l.x()/e4.l.q() 集合工厂
+PlayerShortcut.java,PlayerShortcut.kt,自动,0,播放器快捷键模型：字段与描述符一致
+PlayerStyle.java,PlayerStyle.kt,自动,0,播放器样式模型：字段与描述符一致
+PlaylistInfo.java,PlaylistInfo.kt,自动,0,歌单信息模型：字段与描述符一致
+PoolSnapshot.java,PoolSnapshot.kt,手工,0,账号池快照数据类：2 字段 (pools
+Quality.java,Quality.kt,手工,0,音质枚举：5 档中文值 + rank/defaultExt 保留，Companion.fromBitrate 由嵌套三元还原为 when
+RecommendEngine.java,RecommendEngine.kt,手工,0,"推荐引擎：buildDaily 按 RecommendEngine.smali L522-L3773 完整还原（候选池/收藏歌手 token 按「/、&,，」拆分自分组计数取 top10/搜索词 前3+随机3/词×源 search(term,1,16) 超时 8000ms/sameArtist 忽略大小写过滤/shuffle 取6/分桶交错/收藏为空 8 兜底词随机4/search(term,1,12)/阶段3 非网易源随机2热词 search(term,1,15) 超时7000ms/阶段4 hotToplists 取3歌单 take120→shuffle→take60→songDetails/DailyData(date,songs,basedOn)）；buildStyle 按 L3775-L5063 还原（种子 (date+style.id).hashCode()/非网易源 search(cat,1,20) 取16/网易 topPlaylists(cat,0,6)→shuffle3→playlistMeta→take60→shuffle→take20→songDetails/去重 标题小写|首歌手小写/take40/不调用 sameArtist 与 offer）；全方法为顺序循环 + withTimeoutOrNull + delay，非并发；v6：companion 补 a(source: Source): CharSequence 静态桥（转 buildDaily$lambda$4=Source.short，依据 RecommendEngine.smali L83-91），供 d.kt 分派器调用，编译错误清零。"
+RepeatMode.java,RepeatMode.kt,自动,0,循环模式枚举：取值与播放器状态机一致
+ResolvedUrl.java,ResolvedUrl.kt,自动,0,解析结果数据类：字段（含 trial/extra 与掩码）与描述符一致
+SearchPage.java,SearchPage.kt,自动,0,搜索分页数据类：字段与描述符一致
+SettingsRepo.java,SettingsRepo.kt,手工,0,设置仓库：Q3.z/Q3.Q/Q3.T 经 Q3 各 smali 证为 MutableStateFlow/StateFlow/实现类，已换 kotlinx.coroutines.flow 真实类型；update(block: Function1) 保持不变；v6：update 形参由 Function1<AppSettings，AppSettings> 改为 Kotlin 函数类型 (AppSettings)->AppSettings，lambda 推断链全通，编译错误清零。
+SettingsRepoKt.java,SettingsRepoKt.kt,自动,0,设置默认值顶层定义：defaultPlayerShortcuts 等常量保留
+Song.java,Song.kt,手工,0,歌曲数据类：9 字段与 Song 构造器顺序一致（source/id/title/artist/album/durationMs/coverUrl/extra/origin/vip）
+Source.java,Source.kt,自动,0,音源枚举：取值与 SourceManager 的 shortName/bitrate 表一致
+StyleDef.java,StyleDef.kt,自动,0,风格定义模型：id/cat/name 字段与描述符一致
+ThemeMode.java,ThemeMode.kt,自动,0,主题模式枚举：取值与设置项一致
+Timed.java,Timed.kt,自动,0,带时间戳容器数据类：字段与描述符一致
+UiLayout.java,UiLayout.kt,手工,0,51 字段布局参数数据类：字段序经 UiLayout.smali 取得；copy$default 掩码方向经 L2496-L2505 确认（bit=1 回填 receiver 现值、bit=0 显式覆盖）
+UiPreset.java,UiPreset.kt,手工,0,10 套预设：getSpec 恢复为 getBase().copy(仅掩码清零字段)；每套 low/high 掩码从 UiPreset.smali 各分支 const 常量解码（掩码方向经 UiLayout.copy$default 序言确认），10 套预设的覆盖字段集合已逐一套对（GLASS/NEON/CELADON/RILAKKUMA 各 28、MINIMAL 15、PAPER 12、MAGAZINE 12、OLED 11、RETRO 9、VINYL_NIGHT 8）
+UserPlaylist.java,UserPlaylist.kt,自动,0,用户歌单数据类：字段与描述符一致（含内置收藏歌单 id）
+VisualAssets.java,VisualAssets.kt,手工,0,视觉资源聚合：profilePairs 等结构由 VisualAssets.java 还原；o3.j 已换 kotlin.Pair
+a.java,a.kt,手工,0,合成 lambda 分派器（原 a implements B3.c 即 Function1）：分支表由 a.smali 的 packed-switch 逐 case 还原；超类型已换 kotlin.jvm.functions.Function1；v6：按 a.smali packed-switch 把未转义 $lambda$ 语法级联重建为 AccountRepo.a/c 静态桥调用（case0/case1），编译错误清零。
+b.java,b.kt,手工,0,合成 lambda 分派器（原 b implements B3.c 即 Function1）：5 分支对应 AccountRepo.rename$lambda$9 / setStatus$lambda$11 / set$lambda$13 与 LibraryRepo.renamePlaylist$lambda$9、AppSettings.copy（掩码 i13=-1 / i14=0x3c3）；v6：按 b.smali 把 5 个分支落到 AccountRepo.f/b/e 与 LibraryRepo.j 合成桥，修复 $ 语法与桥缺失级联，编译错误清零。
+c.java,c.kt,手工,0,无参工厂分派器（原 c implements B3.a 即 Function0）：override 方法名随真实接口改为 invoke()；v6：14 个 X.a() 按 c.smali 重建为 @Serializable 生成的 X.serializer()（KSerializer），case2 重建为 Unit，编译错误清零。
+d.java,d.kt,手工,0,合成 lambda 分派器（原 d implements B3.c 即 Function1）：分支表由 d.smali 还原；v6：按 d.smali packed-switch 重建三分支到 CacheRepo.a / LibraryRepo.a / RecommendEngine.a 静态桥，修复未转义 $ 语法，编译错误清零。
+e.java,e.kt,手工,0,合成分派器：分支表由 e.smali 还原；v6：补 import java.io.FileFilter，accept overrides nothing 级联消失，编译错误清零。
+f.java,f.kt,手工,0,"合成 UI 动作分派器（原 f implements B3.a 即 Function0）：14 分支；4 处 N3.AbstractC0419y.s 按 y.smali 描述符 (scope,ctx,start,block,flags) 还原为 scope.launch{}（删 scope 首参与末位掩码）；N.InterfaceC0341a0 有 setValue 故为 MutableState；v6：case0 按 f.smali 重建调 DownloadRepo.b；LauncherIcon.INSTANCE 去前缀；Function1 泛型显式化；:112 超类型 android.os.Parcelable 经补 android 签名桩清零，编译错误清零。"
+g.java,g.kt,手工,0,合成 lambda 分派器（原 g implements B3.c 即 Function1）：分支表由 g.smali 还原
+h.java,h.kt,手工,0,合成绘制分派器（原 h implements B3.c 即 Function1）：Canvas 调用按 i0/d.smali 的两个 $default 桥（l0 掩码 0x78、T 掩码 0x1f0）解出默认实参，R 分支画笔实参按掩码 bit0x10 置位取 i0.g.a；v6：画布 Offset 改公开 (Float，Float) 构造、rect.f9515a/Offset.d/e 改 rect.x/rect.y；i0.g 单例走生成桩 i0.C0814g.f9978a；Int/Float 数值显式转换，编译错误清零。
+source/BilibiliSource.java,source/BilibiliSource.kt,手工,0,"B站音源：cookieHeader 按 BilibiliSource.smali L496-L791 还原（首次缓存检查→V3.c.d 加锁→锁内二次检查→网络→写回；异常路径 L716-L766 恒用硬编码 buvid3 并写回）；resolveCid 分隔符为 `|`（0x7c，非 `?`）；pickStreamUrl 的 e4.l.q 只置只读标记（不排序），p3.n.j0 为去重保序（LinkedHashSet）；audio id 30232/30280/30250/30251 → HIGH/EXHIGH/LOSSLESS/HIRES；候选选择两阶段（eligible 按 rank*100000+id 取最大，eligible 为空则全体取 rank 最小）；playlist 的 Song.id = ""bvid|cid""、album = bvid、title 缺省回退 bvid；search 的 pageSize 夹到 [1,25]；v6：按 WA 批机械规则清 JsonKt 门面前缀、X.INSTANCE、缺 import 与未转义 $ 语法级联；extractPlaylistId 改 String?，编译错误清零。"
+source/CookieTestResult.java,source/CookieTestResult.kt,手工,0,Cookie 校验结果数据类：字段与描述符一致
+source/CookieTester.java,source/CookieTester.kt,手工,0,"网易云 Cookie 校验：请求体合成经 p3.n.s0(map, CookieProvider(6), 24) 还原，CookieProvider case 6 = `""key"":value` 的 JSON 条目格式（c4.w.a 转义 key）；OkHttp 链与 e3 门面（返回混淆 e4 类型）深度耦合，按证据不足整簇保留 FQN；v6：JsonKt 门面与推断级联清零；weapi 传输走 WeapiClient 接口，响应 close+addSuppressed 语义由 ObfuscatedWeapiClient 承接，编译错误清零。"
+source/FivesingSource.java,source/FivesingSource.kt,手工,0,5sing 音源：resolveUrl 五档音质链（rank≥LOSSLESS 且 sq→EXHIGH；rank≥HIGH 且 hq→EXHIGH；无条件 hq→HIGH；sq→EXHIGH；lq→STANDARD），flac/wav 升级 LOSSLESS；search 专辑名三分支修正为 yc→原创 / fc→翻唱 / 其余→音乐（上一轮反转已纠错）；v6：按 WC 批机械规则清 JsonKt/INSTANCE/缺 import/$ 语法级联；extractPlaylistId 改 String?，编译错误清零。
+source/KugouSource.java,source/KugouSource.kt,手工,0,酷狗音源：parseSong 的 K0/H0 赋值方向修正（singer 空取前段、title 空取后段）；playlist specialid 逐字符全数字才用整 URL（非正则提取）；O0 为 trimEnd(vararg)，Qishui 侧实参 ';' 即 trim().trimEnd(';')；v6：按 WB 批机械规则清 JsonKt/INSTANCE/缺 import/$ 语法级联；extractPlaylistId 改 String?，编译错误清零。
+source/KuwoSource.java,source/KuwoSource.kt,手工,0,"酷狗（酷我）音源：convert_url 兜底按 KuwoSource.smali L2211-L2341 还原（trim 后须 startsWith(""http"")，否则 null；ext=extOf 缺省 mp3，ResolvedUrl(raw,ext,STANDARD,KUWO,trial=false,extra=null,mask=0x30)）；hasMore 修正为 pageSize*page < total && songs.isNotEmpty()（上一轮 >= 已纠错）；v6：按 WB 批机械规则清零；候选集合由 e4.l.x()/q() 改 mutableListOf + listIterator；extractPlaylistId 改 String?，编译错误清零。"
+source/MiguSource.java,source/MiguSource.kt,手工,0,"咪咕音源：parseItem 的 copyrightId 缺省空串、song_id 独立取 item[""id""]；resolveUrl 的 wav 跳过条件为 contains(""wav_3d/"") && !contains(""wav_3d_60s/"")；contentId 回退分隔符 `|`（0x7c）两处；ext 优先级为 extOf 非空优先、否则 ZQ/ZQ24/SQ→flac 其余 mp3；音质映射按 ZQ24/ZQ/SQ/HQ/PQ/LQ 的 hashCode 二分逐分支；封面先按原始字段 nullness 取值再统一 normalize；search 的 pageSize 夹到 [1,20]；v6：按 WA 批机械规则清 JsonKt/INSTANCE/缺 import/$ 语法级联；extractPlaylistId 改 String?，编译错误清零。"
+source/MusicSource.java,source/MusicSource.kt,手工,0,音源接口与 cover 默认实现：默认实现按 MusicSource$DefaultImpls.cover 还原
+source/NeteaseSource.java,source/NeteaseSource.kt,手工,0,网易云音源：weapi 加密链与搜索/歌单/相似/热歌/详情各 $lambda 分派器保留结构；函数式接口已换 Function1；b4.y/J2.a/b4.r/L2.c/p3.s0 属证据不足或与内部签名耦合的整簇，保留 FQN；v6：JsonKt 门面归零、weapi 参数改 WeapiParams、125 条编译错误清零。
+source/QQSource.java,source/QQSource.kt,手工,0,"QQ 音乐音源：search 与 vkey 请求体按 smali 还原为 root map + p3.n.s0(map, CookieProvider(6), 24) 的 JSON 序列化，键序 comm/req、req_0/comm 与原实现一致；guid = F3.e.o.f().toString()（10 位 long）；vkey 的 comm.uin 经 K3.v.j0 解析为 Long 缺省 0；v6：按 WB 批机械规则清 JsonKt/INSTANCE/import 级联；:238 临时 cast 还原为忠实写法 F3.e.f2498o.f().toString()；extractPlaylistId 改 String?，编译错误清零。"
+source/QianqianSource.java,source/QianqianSource.kt,手工,0,"千千音源：候选集合按 smali 插入序遍历（3000/LOSSLESS、320/EXHIGH、128/STANDARD、64/STANDARD），e4.l.q 仅冻结不排序；search 的 pageSize 夹到 [1,20]；hasMore 为 size >= min(pageSize,10)；v6：按 WC 批机械规则清零；候选集合改 mutableListOf + listIterator（e4.l.q 仅冻结不排序）；extractPlaylistId 改 String?，编译错误清零。"
+source/QishuiSource.java,source/QishuiSource.kt,手工,0,汽水音乐音源：parseSharePage 与 b.kt 分支 0 共用同一成员访问器 parseSharePage$lambda$1（原合成静态 lambda，按 QishuiSource.smali L299-L378 还原为 walkObjects 逐元素访问器）；分享页导入流程保留；v6：按 WC 批机械规则清零；C3.w 持有器改 Ref<String?>；extractPlaylistId 改 String?，编译错误清零。
+source/SourceManager.java,source/SourceManager.kt,手工,0,多源调度器：importFromShare 改用 Http.resolvePage 的 page.first/page.second 并真正使用重定向后 URL；resolve 的 label4/label5 已按 smali 静态定死——label4 为降档 for 循环回边（:cond_260 L3847 → L3888 本源 resolveUrl → :goto_31c L4151 + if-eqz L4152 回边），label5 在循环体内每档至多一次（守卫 L3963 label4 已成功跳过 / L3965 alt 为空跳过，L4006 以 of(alt.source) 为接收器、alt 为歌曲、同一 lower 再试），循环后 L4154-L4190 仅 cache.put 与 publishQuality、无 resolveUrl；据此删除了上一轮「循环后用原音质再试一次」的错误实现；v6：invalidate 的 p3.B.N(Map) 改取 entry key/value（非 Pair），编译错误清零。
+source/Text.java,source/Text.kt,手工,0,文本清洗工具：clean 等实现按 smali 还原
+source/Weapi.java,source/Weapi.kt,手工,0,网易云 weapi 加密工具：AES/RSA 双加密与参数拼装按 smali 还原；F3.e 随机串未收录于映射表，保留 FQN
+source/a.java,source/a.kt,手工,0,网易云 weapi 合成 lambda 分派器（原 implements b4.c 即 Function1）：加密参数构造，b4.y 与 J2.a 的签名耦合未强行替换；v6：m4.d.q 改 Int.coerceIn（删 import m4.d）；weapi 分派分支强转 WeapiParams 并删 import b4.y，编译错误清零。
+source/b.java,source/b.kt,手工,0,跨屏 Compose lambda 分派器（原 implements B3.c 即 Function1）：5 分支；分支 0 调用 QishuiSource.parseSharePage$lambda$1（两处共用的同一成员函数，未复制内联）；分支 1/2/3/4 对应 AccountRepo.rename/setStatus/set 的 lambda 与 AppSettings.copy（掩码 i13=-1 / i14=0x3c3）；v6：n3.LyricLineRenderer 改 N3 大写包；5 处 State getValue 改 cast 到 N.U0；m3.I 列表包装经 K3.i 继承链（K3.i extends AbstractC1297e implements List）解析，编译错误清零。
